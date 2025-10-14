@@ -3,9 +3,12 @@ Escriba el codigo que ejecute la accion solicitada.
 """
 
 # pylint: disable=import-outside-toplevel
+<<<<<<< HEAD
 import zipfile, os
 import pandas as pd
 from datetime import datetime
+=======
+>>>>>>> 74d71f67b209d822d1bc37f3077807549d96e6b2
 
 
 def clean_campaign_data():
